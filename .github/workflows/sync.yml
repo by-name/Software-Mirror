@@ -1,0 +1,76 @@
+name: 同步 Software-Mirror
+
+on:
+  schedule:
+    - cron: '0 12 * * *'
+  workflow_dispatch:
+    inputs:
+      force:
+        description: '强制重扫所有目录（含已有 metadata）'
+        type: boolean
+        default: false
+      dry_run:
+        description: '只报告不写文件'
+        type: boolean
+        default: false
+
+concurrency:
+  group: software-mirror-sync
+  cancel-in-progress: true
+
+permissions:
+  contents: read
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+
+      - name: 补录缺失的 metadata.json
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          FORCE: ${{ github.event.inputs.force || 'false' }}
+          DRY_RUN: ${{ github.event.inputs.dry_run || 'false' }}
+        run: node scripts/backfill-metadata.js 2>&1 | tee backfill.log
+
+      - name: 提交回 main
+        if: ${{ github.event.inputs.dry_run != 'true' }}
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add -A -- . ':!.github' ':!scripts' ':!*.log'
+          if git diff --cached --quiet; then
+            echo '无变更'
+          else
+            git commit -m "chore(mirror): 补录 metadata [skip ci]" \
+                       -m "run: ${RUN_URL}"
+            git pull --rebase --autostash origin main || true
+            git push origin HEAD:main
+          fi
+        env:
+          RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+
+      - name: 运行摘要
+        if: always()
+        run: |
+          {
+            echo '### 补录结果'
+            echo '```'
+            tail -30 backfill.log
+            echo '```'
+            if [ -f artifacts/backfill-report.json ]; then
+              echo
+              echo '未匹配目录：'
+              jq -r '.miss[] | "- \(.[0]): \(.[1])"' artifacts/backfill-report.json
+            fi
+          } >> "$GITHUB_SUMMARY"
