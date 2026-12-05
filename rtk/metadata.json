@@ -2,25 +2,25 @@
   "releases_link": "https://github.com/rtk-ai/rtk/releases/tag/v1.3.0",
   "repo": "rtk-ai/rtk",
   "tag": "v1.3.0",
-  "stars": 88817,
+  "stars": 88819,
   "fork": false,
-  "synced_at": "2026-12-05T01:06:06.875Z",
+  "published_at": "2026-11-30T08:01:25Z",
+  "synced_at": "2026-12-05T01:51:55.173Z",
   "binaries": {
-    "linux": {
-      "file": "rtk_arm64.deb",
-      "size": 4566104,
-      "url": "https://github.com/rtk-ai/rtk/releases/download/v1.3.0/rtk_arm64.deb"
+    "windows": {
+      "file": "rtk-x86_64-pc-windows-msvc.zip",
+      "size": 6992194,
+      "url": "https://github.com/rtk-ai/rtk/releases/download/v1.3.0/rtk-x86_64-pc-windows-msvc.zip"
     },
     "macos": {
       "file": "rtk-x86_64-apple-darwin.tar.gz",
       "size": 6632092,
       "url": "https://github.com/rtk-ai/rtk/releases/download/v1.3.0/rtk-x86_64-apple-darwin.tar.gz"
     },
-    "windows": {
-      "file": "rtk-x86_64-pc-windows-msvc.zip",
-      "size": 6992194,
-      "url": "https://github.com/rtk-ai/rtk/releases/download/v1.3.0/rtk-x86_64-pc-windows-msvc.zip"
+    "linux": {
+      "file": "rtk-x86_64-unknown-linux-musl.tar.gz",
+      "size": 7245761,
+      "url": "https://github.com/rtk-ai/rtk/releases/download/v1.3.0/rtk-x86_64-unknown-linux-musl.tar.gz"
     }
-  },
-  "published_at": "2026-11-30T08:01:25Z"
+  }
 }

@@ -2,9 +2,9 @@
   "releases_link": "https://github.com/OpenHands/OpenHands/releases/tag/v1.48.0",
   "repo": "OpenHands/OpenHands",
   "tag": "v1.48.0",
-  "stars": 94896,
+  "stars": 94897,
   "fork": false,
-  "synced_at": "2026-12-05T01:05:16.685Z",
+  "synced_at": "2026-12-05T01:51:35.726Z",
   "binaries": {
     "linux": {
       "file": "agent-canvas_1.48.0_amd64.deb",

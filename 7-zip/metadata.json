@@ -5,12 +5,22 @@
   "stars": 4693,
   "fork": false,
   "published_at": "2026-11-07T11:45:33Z",
-  "synced_at": "2026-12-05T01:04:10.215Z",
+  "synced_at": "2026-12-05T01:50:23.632Z",
   "binaries": {
     "windows": {
-      "file": "7z2606-x64.exe",
-      "size": 1659704,
-      "url": "https://github.com/ip7z/7zip/releases/download/26.06/7z2606-x64.exe"
+      "file": "7zr.exe",
+      "size": 600064,
+      "url": "https://github.com/ip7z/7zip/releases/download/26.06/7zr.exe"
+    },
+    "macos": {
+      "file": "7z2606-mac.tar.xz",
+      "size": 965712,
+      "url": "https://github.com/ip7z/7zip/releases/download/26.06/7z2606-mac.tar.xz"
+    },
+    "linux": {
+      "file": "7z2606-linux-x64.tar.xz",
+      "size": 1575552,
+      "url": "https://github.com/ip7z/7zip/releases/download/26.06/7z2606-linux-x64.tar.xz"
     }
   }
 }

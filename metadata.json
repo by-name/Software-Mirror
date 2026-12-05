@@ -1,12 +1,14 @@
 {
-  "synced_at": "2026-12-05T01:06:08.647Z",
-  "count": 15,
+  "synced_at": "2026-12-05T01:51:57.111Z",
+  "count": 17,
   "projects": [
     {
       "name": "7-zip",
       "releases_link": "https://github.com/ip7z/7zip/releases/tag/26.06",
       "tag": "26.06",
       "platforms": [
+        "linux",
+        "macos",
         "windows"
       ]
     },
@@ -15,7 +17,8 @@
       "releases_link": "https://github.com/Panniantong/Agent-Reach/releases/tag/v1.6.1",
       "tag": "v1.6.1",
       "platforms": [
-        "linux"
+        "linux",
+        "unknown"
       ]
     },
     {
@@ -23,7 +26,8 @@
       "releases_link": "https://github.com/tt-a1i/archify/releases/tag/v3.3.4",
       "tag": "v3.3.4",
       "platforms": [
-        "linux"
+        "linux",
+        "unknown"
       ]
     },
     {
@@ -50,7 +54,8 @@
       "tag": "v0.72.0",
       "platforms": [
         "linux",
-        "macos"
+        "macos",
+        "unknown"
       ]
     },
     {
@@ -72,12 +77,31 @@
       ]
     },
     {
+      "name": "n8n",
+      "releases_link": "https://github.com/n8n-io/n8n/releases/tag/n8n%403.4.4",
+      "tag": "n8n@3.4.4",
+      "platforms": [
+        "unknown"
+      ]
+    },
+    {
       "name": "OpenHands",
       "releases_link": "https://github.com/OpenHands/OpenHands/releases/tag/v1.48.0",
       "tag": "v1.48.0",
       "platforms": [
         "linux",
         "macos",
+        "windows"
+      ]
+    },
+    {
+      "name": "Pake",
+      "releases_link": "https://github.com/tw93/Pake/releases/tag/V3.21.0",
+      "tag": "V3.21.0",
+      "platforms": [
+        "linux",
+        "macos",
+        "unknown",
         "windows"
       ]
     },
@@ -106,7 +130,8 @@
       "releases_link": "https://github.com/tldr-pages/tldr/releases/tag/v2.3",
       "tag": "v2.3",
       "platforms": [
-        "linux"
+        "linux",
+        "unknown"
       ]
     },
     {
@@ -114,7 +139,8 @@
       "releases_link": "https://github.com/GetSoftwares/Vanilla-Minecraft-Downloader/releases/tag/1.0.4",
       "tag": "1.0.4",
       "platforms": [
-        "linux"
+        "linux",
+        "unknown"
       ]
     },
     {
@@ -122,7 +148,8 @@
       "releases_link": "https://github.com/Raphire/Win11Debloat/releases/tag/2026.10.30",
       "tag": "2026.10.30",
       "platforms": [
-        "linux"
+        "linux",
+        "windows"
       ]
     },
     {

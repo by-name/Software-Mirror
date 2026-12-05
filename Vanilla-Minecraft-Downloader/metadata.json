@@ -5,12 +5,18 @@
   "stars": 3,
   "fork": false,
   "published_at": "2026-11-02T14:05:54Z",
-  "synced_at": "2026-12-05T01:05:17.171Z",
+  "synced_at": "2026-12-05T01:51:37.251Z",
   "binaries": {
+    "unknown": {
+      "file": "VMD-1.0.4-amd64.zip",
+      "size": 17859228,
+      "url": "https://github.com/GetSoftwares/Vanilla-Minecraft-Downloader/releases/download/1.0.4/VMD-1.0.4-amd64.zip",
+      "arch": "x64"
+    },
     "linux": {
-      "file": "VMD-1.0.4-x86.zip",
-      "size": 16528660,
-      "url": "https://github.com/GetSoftwares/Vanilla-Minecraft-Downloader/releases/download/1.0.4/VMD-1.0.4-x86.zip"
+      "file": "VMD-1.0.4-amd64.zip",
+      "size": 17859228,
+      "url": "https://github.com/GetSoftwares/Vanilla-Minecraft-Downloader/releases/download/1.0.4/VMD-1.0.4-amd64.zip"
     }
   }
 }
