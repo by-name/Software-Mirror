@@ -2,9 +2,9 @@
   "releases_link": "https://github.com/yt-dlp/yt-dlp/releases/tag/2026.11.23",
   "repo": "yt-dlp/yt-dlp",
   "tag": "2026.11.23",
-  "stars": 212924,
+  "stars": 212925,
   "fork": false,
-  "synced_at": "2026-12-05T01:02:24.516Z",
+  "synced_at": "2026-12-05T01:06:08.639Z",
   "binaries": {
     "windows": {
       "file": "yt-dlp_x86.exe",

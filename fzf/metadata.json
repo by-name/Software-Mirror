@@ -1,0 +1,26 @@
+{
+  "releases_link": "https://github.com/junegunn/fzf/releases/tag/v0.75.0",
+  "repo": "junegunn/fzf",
+  "tag": "v0.75.0",
+  "stars": 84828,
+  "fork": false,
+  "synced_at": "2026-12-05T01:05:52.898Z",
+  "binaries": {
+    "linux": {
+      "file": "fzf_0.75.0_s390x.deb",
+      "size": 2229946,
+      "url": "https://github.com/junegunn/fzf/releases/download/v0.75.0/fzf_0.75.0_s390x.deb"
+    },
+    "macos": {
+      "file": "fzf-0.75.0-darwin_arm64.tar.gz",
+      "size": 2157108,
+      "url": "https://github.com/junegunn/fzf/releases/download/v0.75.0/fzf-0.75.0-darwin_arm64.tar.gz"
+    },
+    "windows": {
+      "file": "fzf-0.75.0-windows_arm64.zip",
+      "size": 2294775,
+      "url": "https://github.com/junegunn/fzf/releases/download/v0.75.0/fzf-0.75.0-windows_arm64.zip"
+    }
+  },
+  "published_at": "2026-11-07T12:03:59Z"
+}

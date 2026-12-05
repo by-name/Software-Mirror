@@ -1,6 +1,6 @@
 {
-  "synced_at": "2026-12-05T01:02:24.522Z",
-  "count": 10,
+  "synced_at": "2026-12-05T01:06:08.647Z",
+  "count": 15,
   "projects": [
     {
       "name": "7-zip",
@@ -35,12 +35,32 @@
       ]
     },
     {
+      "name": "fzf",
+      "releases_link": "https://github.com/junegunn/fzf/releases/tag/v0.75.0",
+      "tag": "v0.75.0",
+      "platforms": [
+        "linux",
+        "macos",
+        "windows"
+      ]
+    },
+    {
       "name": "gemini-cli",
       "releases_link": "https://github.com/google-gemini/gemini-cli/releases/tag/v0.72.0",
       "tag": "v0.72.0",
       "platforms": [
         "linux",
         "macos"
+      ]
+    },
+    {
+      "name": "lazygit",
+      "releases_link": "https://github.com/jesseduffield/lazygit/releases/tag/v0.67.0",
+      "tag": "v0.67.0",
+      "platforms": [
+        "linux",
+        "macos",
+        "windows"
       ]
     },
     {
@@ -62,6 +82,16 @@
       ]
     },
     {
+      "name": "ripgrep",
+      "releases_link": "https://github.com/BurntSushi/ripgrep/releases/tag/16.0.0",
+      "tag": "16.0.0",
+      "platforms": [
+        "linux",
+        "macos",
+        "windows"
+      ]
+    },
+    {
       "name": "rtk",
       "releases_link": "https://github.com/rtk-ai/rtk/releases/tag/v1.3.0",
       "tag": "v1.3.0",
@@ -72,9 +102,25 @@
       ]
     },
     {
+      "name": "tldr",
+      "releases_link": "https://github.com/tldr-pages/tldr/releases/tag/v2.3",
+      "tag": "v2.3",
+      "platforms": [
+        "linux"
+      ]
+    },
+    {
       "name": "Vanilla-Minecraft-Downloader",
       "releases_link": "https://github.com/GetSoftwares/Vanilla-Minecraft-Downloader/releases/tag/1.0.4",
       "tag": "1.0.4",
+      "platforms": [
+        "linux"
+      ]
+    },
+    {
+      "name": "Win11Debloat",
+      "releases_link": "https://github.com/Raphire/Win11Debloat/releases/tag/2026.10.30",
+      "tag": "2026.10.30",
       "platforms": [
         "linux"
       ]

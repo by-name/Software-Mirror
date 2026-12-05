@@ -1,0 +1,16 @@
+{
+  "releases_link": "https://github.com/tldr-pages/tldr/releases/tag/v2.3",
+  "repo": "tldr-pages/tldr",
+  "tag": "v2.3",
+  "stars": 64363,
+  "fork": false,
+  "synced_at": "2026-12-05T01:06:07.851Z",
+  "binaries": {
+    "linux": {
+      "file": "tldr.zip",
+      "size": 21995464,
+      "url": "https://github.com/tldr-pages/tldr/releases/download/v2.3/tldr.zip"
+    }
+  },
+  "published_at": "2025-03-07T10:33:27Z"
+}
