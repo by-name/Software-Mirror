@@ -1,0 +1,26 @@
+{
+  "releases_link": "https://github.com/OpenHands/OpenHands/releases/tag/v1.48.0",
+  "repo": "OpenHands/OpenHands",
+  "tag": "v1.48.0",
+  "stars": 94897,
+  "fork": false,
+  "synced_at": "2026-12-05T01:01:39.655Z",
+  "binaries": {
+    "linux": {
+      "file": "agent-canvas_1.48.0_amd64.deb",
+      "size": 158020740,
+      "url": "https://github.com/OpenHands/OpenHands/releases/download/v1.48.0/agent-canvas_1.48.0_amd64.deb"
+    },
+    "macos": {
+      "file": "OpenHands-Agent-Canvas-1.48.0-universal.dmg",
+      "size": 350350258,
+      "url": "https://github.com/OpenHands/OpenHands/releases/download/v1.48.0/OpenHands-Agent-Canvas-1.48.0-universal.dmg"
+    },
+    "windows": {
+      "file": "OpenHands-Agent-Canvas-Setup-1.48.0.exe",
+      "size": 168957544,
+      "url": "https://github.com/OpenHands/OpenHands/releases/download/v1.48.0/OpenHands-Agent-Canvas-Setup-1.48.0.exe"
+    }
+  },
+  "published_at": "2026-12-02T20:38:26Z"
+}

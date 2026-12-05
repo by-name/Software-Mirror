@@ -1,0 +1,26 @@
+{
+  "releases_link": "https://github.com/yt-dlp/yt-dlp/releases/tag/2026.11.23",
+  "repo": "yt-dlp/yt-dlp",
+  "tag": "2026.11.23",
+  "stars": 212924,
+  "fork": false,
+  "synced_at": "2026-12-05T01:02:24.516Z",
+  "binaries": {
+    "windows": {
+      "file": "yt-dlp_x86.exe",
+      "size": 18663555,
+      "url": "https://github.com/yt-dlp/yt-dlp/releases/download/2026.11.23/yt-dlp_x86.exe"
+    },
+    "linux": {
+      "file": "yt-dlp_win_x86.zip",
+      "size": 18750312,
+      "url": "https://github.com/yt-dlp/yt-dlp/releases/download/2026.11.23/yt-dlp_win_x86.zip"
+    },
+    "macos": {
+      "file": "yt-dlp_macos.zip",
+      "size": 54175412,
+      "url": "https://github.com/yt-dlp/yt-dlp/releases/download/2026.11.23/yt-dlp_macos.zip"
+    }
+  },
+  "published_at": "2026-11-23T23:49:56Z"
+}

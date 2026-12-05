@@ -1,0 +1,93 @@
+{
+  "synced_at": "2026-12-05T01:02:24.522Z",
+  "count": 10,
+  "projects": [
+    {
+      "name": "7-zip",
+      "releases_link": "https://github.com/ip7z/7zip/releases/tag/26.06",
+      "tag": "26.06",
+      "platforms": [
+        "windows"
+      ]
+    },
+    {
+      "name": "Agent-Reach",
+      "releases_link": "https://github.com/Panniantong/Agent-Reach/releases/tag/v1.6.1",
+      "tag": "v1.6.1",
+      "platforms": [
+        "linux"
+      ]
+    },
+    {
+      "name": "archify",
+      "releases_link": "https://github.com/tt-a1i/archify/releases/tag/v3.3.4",
+      "tag": "v3.3.4",
+      "platforms": [
+        "linux"
+      ]
+    },
+    {
+      "name": "Campfire",
+      "releases_link": "https://github.com/Xocio/Campfire/releases/tag/v1.1.34",
+      "tag": "v1.1.34",
+      "platforms": [
+        "windows"
+      ]
+    },
+    {
+      "name": "gemini-cli",
+      "releases_link": "https://github.com/google-gemini/gemini-cli/releases/tag/v0.72.0",
+      "tag": "v0.72.0",
+      "platforms": [
+        "linux",
+        "macos"
+      ]
+    },
+    {
+      "name": "LinkSwift",
+      "releases_link": "https://github.com/hmjz100/LinkSwift/releases/tag/v1.1.3",
+      "tag": "v1.1.3",
+      "platforms": [
+        "unknown"
+      ]
+    },
+    {
+      "name": "OpenHands",
+      "releases_link": "https://github.com/OpenHands/OpenHands/releases/tag/v1.48.0",
+      "tag": "v1.48.0",
+      "platforms": [
+        "linux",
+        "macos",
+        "windows"
+      ]
+    },
+    {
+      "name": "rtk",
+      "releases_link": "https://github.com/rtk-ai/rtk/releases/tag/v1.3.0",
+      "tag": "v1.3.0",
+      "platforms": [
+        "linux",
+        "macos",
+        "windows"
+      ]
+    },
+    {
+      "name": "Vanilla-Minecraft-Downloader",
+      "releases_link": "https://github.com/GetSoftwares/Vanilla-Minecraft-Downloader/releases/tag/1.0.4",
+      "tag": "1.0.4",
+      "platforms": [
+        "linux"
+      ]
+    },
+    {
+      "name": "yt-dlp",
+      "releases_link": "https://github.com/yt-dlp/yt-dlp/releases/tag/2026.11.23",
+      "tag": "2026.11.23",
+      "platforms": [
+        "linux",
+        "macos",
+        "windows"
+      ]
+    }
+  ]
+}
