@@ -5,22 +5,25 @@
   "stars": 84828,
   "fork": false,
   "published_at": "2026-11-07T12:03:59Z",
-  "synced_at": "2026-12-05T01:51:39.852Z",
+  "synced_at": "2026-12-05T19:56:25.997Z",
   "binaries": {
     "windows": {
       "file": "fzf-0.75.0-windows_amd64.msi",
       "size": 2121728,
-      "url": "https://github.com/junegunn/fzf/releases/download/v0.75.0/fzf-0.75.0-windows_amd64.msi"
+      "url": "https://github.com/junegunn/fzf/releases/download/v0.75.0/fzf-0.75.0-windows_amd64.msi",
+      "arch": "x64"
     },
     "macos": {
       "file": "fzf-0.75.0-darwin_amd64.tar.gz",
       "size": 2364718,
-      "url": "https://github.com/junegunn/fzf/releases/download/v0.75.0/fzf-0.75.0-darwin_amd64.tar.gz"
+      "url": "https://github.com/junegunn/fzf/releases/download/v0.75.0/fzf-0.75.0-darwin_amd64.tar.gz",
+      "arch": "x64"
     },
     "linux": {
       "file": "fzf-0.75.0-linux_amd64.tar.gz",
       "size": 2294235,
-      "url": "https://github.com/junegunn/fzf/releases/download/v0.75.0/fzf-0.75.0-linux_amd64.tar.gz"
+      "url": "https://github.com/junegunn/fzf/releases/download/v0.75.0/fzf-0.75.0-linux_amd64.tar.gz",
+      "arch": "x64"
     }
   }
 }

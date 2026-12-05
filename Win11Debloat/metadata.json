@@ -5,18 +5,13 @@
   "stars": 64369,
   "fork": false,
   "published_at": "2026-10-31T00:58:26Z",
-  "synced_at": "2026-12-05T01:51:38.177Z",
+  "synced_at": "2026-12-05T19:56:24.967Z",
   "binaries": {
     "windows": {
       "file": "Win11Debloat.zip",
       "size": 759285,
       "url": "https://github.com/Raphire/Win11Debloat/releases/download/2026.10.30/Win11Debloat.zip",
       "arch": "x64"
-    },
-    "linux": {
-      "file": "Win11Debloat.zip",
-      "size": 759285,
-      "url": "https://github.com/Raphire/Win11Debloat/releases/download/2026.10.30/Win11Debloat.zip"
     }
   }
 }

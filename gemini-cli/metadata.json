@@ -5,23 +5,19 @@
   "stars": 109603,
   "fork": false,
   "published_at": "2026-12-02T05:40:47Z",
-  "synced_at": "2026-12-05T01:51:41.229Z",
+  "synced_at": "2026-12-05T19:56:26.482Z",
   "binaries": {
     "macos": {
       "file": "gemini-darwin-x64-unsigned.zip",
       "size": 38045898,
-      "url": "https://github.com/google-gemini/gemini-cli/releases/download/v0.72.0/gemini-darwin-x64-unsigned.zip"
+      "url": "https://github.com/google-gemini/gemini-cli/releases/download/v0.72.0/gemini-darwin-x64-unsigned.zip",
+      "arch": "x64"
     },
     "unknown": {
       "file": "gemini-cli-bundle.zip",
       "size": 21273638,
       "url": "https://github.com/google-gemini/gemini-cli/releases/download/v0.72.0/gemini-cli-bundle.zip",
       "arch": "x64"
-    },
-    "linux": {
-      "file": "gemini-cli-bundle.zip",
-      "size": 21273638,
-      "url": "https://github.com/google-gemini/gemini-cli/releases/download/v0.72.0/gemini-cli-bundle.zip"
     }
   }
 }

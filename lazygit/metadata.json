@@ -5,22 +5,25 @@
   "stars": 84314,
   "fork": false,
   "published_at": "2026-12-02T12:43:59Z",
-  "synced_at": "2026-12-05T01:51:42.069Z",
+  "synced_at": "2026-12-05T19:56:27.005Z",
   "binaries": {
     "windows": {
       "file": "lazygit_0.67.0_windows_x86_64.zip",
       "size": 7787606,
-      "url": "https://github.com/jesseduffield/lazygit/releases/download/v0.67.0/lazygit_0.67.0_windows_x86_64.zip"
+      "url": "https://github.com/jesseduffield/lazygit/releases/download/v0.67.0/lazygit_0.67.0_windows_x86_64.zip",
+      "arch": "x64"
     },
     "macos": {
       "file": "lazygit_0.67.0_darwin_x86_64.tar.gz",
       "size": 7665888,
-      "url": "https://github.com/jesseduffield/lazygit/releases/download/v0.67.0/lazygit_0.67.0_darwin_x86_64.tar.gz"
+      "url": "https://github.com/jesseduffield/lazygit/releases/download/v0.67.0/lazygit_0.67.0_darwin_x86_64.tar.gz",
+      "arch": "x64"
     },
     "linux": {
       "file": "lazygit_0.67.0_linux_x86_64.tar.gz",
       "size": 7545602,
-      "url": "https://github.com/jesseduffield/lazygit/releases/download/v0.67.0/lazygit_0.67.0_linux_x86_64.tar.gz"
+      "url": "https://github.com/jesseduffield/lazygit/releases/download/v0.67.0/lazygit_0.67.0_linux_x86_64.tar.gz",
+      "arch": "x64"
     }
   }
 }

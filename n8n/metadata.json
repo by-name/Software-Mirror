@@ -5,12 +5,13 @@
   "stars": 213119,
   "fork": false,
   "published_at": "2026-12-04T08:19:45Z",
-  "synced_at": "2026-12-05T01:51:42.908Z",
+  "synced_at": "2026-12-05T19:56:27.551Z",
   "binaries": {
     "unknown": {
       "file": "THIRD_PARTY_LICENSES.md",
       "size": 142029,
-      "url": "https://github.com/n8n-io/n8n/releases/download/n8n%403.4.4/THIRD_PARTY_LICENSES.md"
+      "url": "https://github.com/n8n-io/n8n/releases/download/n8n%403.4.4/THIRD_PARTY_LICENSES.md",
+      "arch": "x64"
     }
   }
 }

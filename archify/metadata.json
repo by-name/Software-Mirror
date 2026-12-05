@@ -5,18 +5,13 @@
   "stars": 103383,
   "fork": false,
   "published_at": "2026-12-01T14:45:10Z",
-  "synced_at": "2026-12-05T01:51:38.983Z",
+  "synced_at": "2026-12-05T19:56:25.499Z",
   "binaries": {
     "unknown": {
       "file": "archify.zip",
       "size": 5518085,
       "url": "https://github.com/tt-a1i/archify/releases/download/v3.3.4/archify.zip",
       "arch": "x64"
-    },
-    "linux": {
-      "file": "archify.zip",
-      "size": 5518085,
-      "url": "https://github.com/tt-a1i/archify/releases/download/v3.3.4/archify.zip"
     }
   }
 }
