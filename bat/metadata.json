@@ -5,22 +5,25 @@
   "stars": 61806,
   "fork": false,
   "published_at": "2026-11-28T07:21:06Z",
-  "synced_at": "2026-12-06T03:36:12.170Z",
+  "synced_at": "2026-12-06T19:55:25.786Z",
   "binaries": {
     "windows": {
       "file": "bat-v0.27.0-x86_64-pc-windows-msvc.zip",
       "size": 4014447,
-      "url": "https://github.com/sharkdp/bat/releases/download/v0.27.0/bat-v0.27.0-x86_64-pc-windows-msvc.zip"
+      "url": "https://github.com/sharkdp/bat/releases/download/v0.27.0/bat-v0.27.0-x86_64-pc-windows-msvc.zip",
+      "arch": "x64"
     },
     "macos": {
       "file": "bat-v0.27.0-x86_64-apple-darwin.tar.gz",
       "size": 3875446,
-      "url": "https://github.com/sharkdp/bat/releases/download/v0.27.0/bat-v0.27.0-x86_64-apple-darwin.tar.gz"
+      "url": "https://github.com/sharkdp/bat/releases/download/v0.27.0/bat-v0.27.0-x86_64-apple-darwin.tar.gz",
+      "arch": "x64"
     },
     "linux": {
       "file": "bat-v0.27.0-x86_64-unknown-linux-gnu.tar.gz",
       "size": 3986830,
-      "url": "https://github.com/sharkdp/bat/releases/download/v0.27.0/bat-v0.27.0-x86_64-unknown-linux-gnu.tar.gz"
+      "url": "https://github.com/sharkdp/bat/releases/download/v0.27.0/bat-v0.27.0-x86_64-unknown-linux-gnu.tar.gz",
+      "arch": "x64"
     }
   }
 }

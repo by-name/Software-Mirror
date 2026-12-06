@@ -5,18 +5,13 @@
   "stars": 117439,
   "fork": false,
   "published_at": "2026-11-01T07:24:15Z",
-  "synced_at": "2026-12-06T03:34:54.122Z",
+  "synced_at": "2026-12-06T19:55:21.198Z",
   "binaries": {
     "unknown": {
       "file": "agent-reach.zip",
       "size": 687490,
       "url": "https://github.com/Panniantong/Agent-Reach/releases/download/v1.6.1/agent-reach.zip",
       "arch": "x64"
-    },
-    "linux": {
-      "file": "agent-reach.zip",
-      "size": 687490,
-      "url": "https://github.com/Panniantong/Agent-Reach/releases/download/v1.6.1/agent-reach.zip"
     }
   }
 }

@@ -5,18 +5,13 @@
   "stars": 56485,
   "fork": false,
   "published_at": "2026-11-25T18:28:57Z",
-  "synced_at": "2026-12-06T03:36:20.064Z",
+  "synced_at": "2026-12-06T19:55:29.451Z",
   "binaries": {
     "unknown": {
       "file": "obsidian-gemini.tar.gz",
       "size": 22354,
       "url": "https://github.com/obsidianmd/obsidian-skills/releases/download/1.2.3/obsidian-gemini.tar.gz",
       "arch": "x64"
-    },
-    "linux": {
-      "file": "obsidian-gemini.tar.gz",
-      "size": 22354,
-      "url": "https://github.com/obsidianmd/obsidian-skills/releases/download/1.2.3/obsidian-gemini.tar.gz"
     }
   }
 }

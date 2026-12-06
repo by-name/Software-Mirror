@@ -5,12 +5,13 @@
   "stars": 462,
   "fork": false,
   "published_at": "2026-12-05T16:04:40Z",
-  "synced_at": "2026-12-06T03:34:57.116Z",
+  "synced_at": "2026-12-06T19:55:21.733Z",
   "binaries": {
     "windows": {
       "file": "Campfire.exe",
       "size": 3167392,
-      "url": "https://github.com/Xocio/Campfire/releases/download/v1.1.35/Campfire.exe"
+      "url": "https://github.com/Xocio/Campfire/releases/download/v1.1.35/Campfire.exe",
+      "arch": "x64"
     }
   }
 }

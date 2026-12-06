@@ -1,5 +1,5 @@
 {
-  "synced_at": "2026-12-06T03:36:35.048Z",
+  "synced_at": "2026-12-06T19:56:34.721Z",
   "count": 21,
   "projects": [
     {
@@ -17,16 +17,14 @@
       "releases_link": "https://github.com/Panniantong/Agent-Reach/releases/tag/v1.6.1",
       "tag": "v1.6.1",
       "platforms": [
-        "linux",
         "unknown"
       ]
     },
     {
       "name": "archify",
-      "releases_link": "https://github.com/tt-a1i/archify/releases/tag/v3.3.4",
-      "tag": "v3.3.4",
+      "releases_link": "https://github.com/tt-a1i/archify/releases/tag/v3.3.5",
+      "tag": "v3.3.5",
       "platforms": [
-        "linux",
         "unknown"
       ]
     },
@@ -73,7 +71,6 @@
       "releases_link": "https://github.com/google-gemini/gemini-cli/releases/tag/v0.72.0",
       "tag": "v0.72.0",
       "platforms": [
-        "linux",
         "macos",
         "unknown"
       ]
@@ -119,7 +116,6 @@
       "releases_link": "https://github.com/obsidianmd/obsidian-skills/releases/tag/1.2.3",
       "tag": "1.2.3",
       "platforms": [
-        "linux",
         "unknown"
       ]
     },
@@ -140,7 +136,6 @@
       "platforms": [
         "linux",
         "macos",
-        "unknown",
         "windows"
       ]
     },
@@ -169,7 +164,6 @@
       "releases_link": "https://github.com/tldr-pages/tldr/releases/tag/v2.3",
       "tag": "v2.3",
       "platforms": [
-        "linux",
         "unknown"
       ]
     },
@@ -178,7 +172,6 @@
       "releases_link": "https://github.com/GetSoftwares/Vanilla-Minecraft-Downloader/releases/tag/1.0.4",
       "tag": "1.0.4",
       "platforms": [
-        "linux",
         "unknown"
       ]
     },
@@ -187,7 +180,6 @@
       "releases_link": "https://github.com/Raphire/Win11Debloat/releases/tag/2026.10.30",
       "tag": "2026.10.30",
       "platforms": [
-        "linux",
         "windows"
       ]
     },

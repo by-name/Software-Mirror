@@ -5,22 +5,25 @@
   "stars": 54796,
   "fork": false,
   "published_at": "2025-03-29T15:29:08Z",
-  "synced_at": "2026-12-06T03:36:13.811Z",
+  "synced_at": "2026-12-06T19:55:26.263Z",
   "binaries": {
     "windows": {
       "file": "dive_0.13.1_windows_amd64.zip",
       "size": 4130206,
-      "url": "https://github.com/wagoodman/dive/releases/download/v0.13.1/dive_0.13.1_windows_amd64.zip"
+      "url": "https://github.com/wagoodman/dive/releases/download/v0.13.1/dive_0.13.1_windows_amd64.zip",
+      "arch": "x64"
     },
     "macos": {
       "file": "dive_0.13.1_darwin_amd64.tar.gz",
       "size": 4102132,
-      "url": "https://github.com/wagoodman/dive/releases/download/v0.13.1/dive_0.13.1_darwin_amd64.tar.gz"
+      "url": "https://github.com/wagoodman/dive/releases/download/v0.13.1/dive_0.13.1_darwin_amd64.tar.gz",
+      "arch": "x64"
     },
     "linux": {
       "file": "dive_0.13.1_linux_amd64.tar.gz",
       "size": 4026656,
-      "url": "https://github.com/wagoodman/dive/releases/download/v0.13.1/dive_0.13.1_linux_amd64.tar.gz"
+      "url": "https://github.com/wagoodman/dive/releases/download/v0.13.1/dive_0.13.1_linux_amd64.tar.gz",
+      "arch": "x64"
     }
   }
 }

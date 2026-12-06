@@ -5,22 +5,25 @@
   "stars": 213205,
   "fork": false,
   "published_at": "2026-12-06T01:09:05Z",
-  "synced_at": "2026-12-06T03:36:35.041Z",
+  "synced_at": "2026-12-06T19:55:31.935Z",
   "binaries": {
     "windows": {
       "file": "yt-dlp.exe",
       "size": 23634477,
-      "url": "https://github.com/yt-dlp/yt-dlp/releases/download/2026.12.06/yt-dlp.exe"
+      "url": "https://github.com/yt-dlp/yt-dlp/releases/download/2026.12.06/yt-dlp.exe",
+      "arch": "x64"
     },
     "macos": {
       "file": "yt-dlp_macos.zip",
       "size": 54194372,
-      "url": "https://github.com/yt-dlp/yt-dlp/releases/download/2026.12.06/yt-dlp_macos.zip"
+      "url": "https://github.com/yt-dlp/yt-dlp/releases/download/2026.12.06/yt-dlp_macos.zip",
+      "arch": "x64"
     },
     "linux": {
       "file": "yt-dlp_linux",
       "size": 41146552,
-      "url": "https://github.com/yt-dlp/yt-dlp/releases/download/2026.12.06/yt-dlp_linux"
+      "url": "https://github.com/yt-dlp/yt-dlp/releases/download/2026.12.06/yt-dlp_linux",
+      "arch": "x64"
     }
   }
 }
