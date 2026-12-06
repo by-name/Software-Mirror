@@ -1,6 +1,6 @@
 {
-  "synced_at": "2026-12-05T19:57:32.733Z",
-  "count": 19,
+  "synced_at": "2026-12-06T03:36:35.048Z",
+  "count": 21,
   "projects": [
     {
       "name": "7-zip",
@@ -17,6 +17,7 @@
       "releases_link": "https://github.com/Panniantong/Agent-Reach/releases/tag/v1.6.1",
       "tag": "v1.6.1",
       "platforms": [
+        "linux",
         "unknown"
       ]
     },
@@ -25,6 +26,7 @@
       "releases_link": "https://github.com/tt-a1i/archify/releases/tag/v3.3.4",
       "tag": "v3.3.4",
       "platforms": [
+        "linux",
         "unknown"
       ]
     },
@@ -47,6 +49,16 @@
       ]
     },
     {
+      "name": "dive",
+      "releases_link": "https://github.com/wagoodman/dive/releases/tag/v0.13.1",
+      "tag": "v0.13.1",
+      "platforms": [
+        "linux",
+        "macos",
+        "windows"
+      ]
+    },
+    {
       "name": "fzf",
       "releases_link": "https://github.com/junegunn/fzf/releases/tag/v0.75.0",
       "tag": "v0.75.0",
@@ -61,8 +73,19 @@
       "releases_link": "https://github.com/google-gemini/gemini-cli/releases/tag/v0.72.0",
       "tag": "v0.72.0",
       "platforms": [
+        "linux",
         "macos",
         "unknown"
+      ]
+    },
+    {
+      "name": "herdr",
+      "releases_link": "https://github.com/herdrdev/herdr/releases/tag/v0.9.5",
+      "tag": "v0.9.5",
+      "platforms": [
+        "linux",
+        "macos",
+        "windows"
       ]
     },
     {
@@ -96,6 +119,7 @@
       "releases_link": "https://github.com/obsidianmd/obsidian-skills/releases/tag/1.2.3",
       "tag": "1.2.3",
       "platforms": [
+        "linux",
         "unknown"
       ]
     },
@@ -116,6 +140,7 @@
       "platforms": [
         "linux",
         "macos",
+        "unknown",
         "windows"
       ]
     },
@@ -144,6 +169,7 @@
       "releases_link": "https://github.com/tldr-pages/tldr/releases/tag/v2.3",
       "tag": "v2.3",
       "platforms": [
+        "linux",
         "unknown"
       ]
     },
@@ -152,6 +178,7 @@
       "releases_link": "https://github.com/GetSoftwares/Vanilla-Minecraft-Downloader/releases/tag/1.0.4",
       "tag": "1.0.4",
       "platforms": [
+        "linux",
         "unknown"
       ]
     },
@@ -160,13 +187,14 @@
       "releases_link": "https://github.com/Raphire/Win11Debloat/releases/tag/2026.10.30",
       "tag": "2026.10.30",
       "platforms": [
+        "linux",
         "windows"
       ]
     },
     {
       "name": "yt-dlp",
-      "releases_link": "https://github.com/yt-dlp/yt-dlp/releases/tag/2026.11.23",
-      "tag": "2026.11.23",
+      "releases_link": "https://github.com/yt-dlp/yt-dlp/releases/tag/2026.12.06",
+      "tag": "2026.12.06",
       "platforms": [
         "linux",
         "macos",

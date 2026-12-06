@@ -2,28 +2,25 @@
   "releases_link": "https://github.com/jesseduffield/lazygit/releases/tag/v0.67.0",
   "repo": "jesseduffield/lazygit",
   "tag": "v0.67.0",
-  "stars": 84314,
+  "stars": 84347,
   "fork": false,
   "published_at": "2026-12-02T12:43:59Z",
-  "synced_at": "2026-12-05T19:56:27.005Z",
+  "synced_at": "2026-12-06T03:36:18.170Z",
   "binaries": {
     "windows": {
       "file": "lazygit_0.67.0_windows_x86_64.zip",
       "size": 7787606,
-      "url": "https://github.com/jesseduffield/lazygit/releases/download/v0.67.0/lazygit_0.67.0_windows_x86_64.zip",
-      "arch": "x64"
+      "url": "https://github.com/jesseduffield/lazygit/releases/download/v0.67.0/lazygit_0.67.0_windows_x86_64.zip"
     },
     "macos": {
       "file": "lazygit_0.67.0_darwin_x86_64.tar.gz",
       "size": 7665888,
-      "url": "https://github.com/jesseduffield/lazygit/releases/download/v0.67.0/lazygit_0.67.0_darwin_x86_64.tar.gz",
-      "arch": "x64"
+      "url": "https://github.com/jesseduffield/lazygit/releases/download/v0.67.0/lazygit_0.67.0_darwin_x86_64.tar.gz"
     },
     "linux": {
       "file": "lazygit_0.67.0_linux_x86_64.tar.gz",
       "size": 7545602,
-      "url": "https://github.com/jesseduffield/lazygit/releases/download/v0.67.0/lazygit_0.67.0_linux_x86_64.tar.gz",
-      "arch": "x64"
+      "url": "https://github.com/jesseduffield/lazygit/releases/download/v0.67.0/lazygit_0.67.0_linux_x86_64.tar.gz"
     }
   }
 }

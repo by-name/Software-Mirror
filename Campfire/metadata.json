@@ -2,16 +2,15 @@
   "releases_link": "https://github.com/Xocio/Campfire/releases/tag/v1.1.35",
   "repo": "Xocio/Campfire",
   "tag": "v1.1.35",
-  "stars": 461,
+  "stars": 462,
   "fork": false,
   "published_at": "2026-12-05T16:04:40Z",
-  "synced_at": "2026-12-05T19:56:22.405Z",
+  "synced_at": "2026-12-06T03:34:57.116Z",
   "binaries": {
     "windows": {
       "file": "Campfire.exe",
       "size": 3167392,
-      "url": "https://github.com/Xocio/Campfire/releases/download/v1.1.35/Campfire.exe",
-      "arch": "x64"
+      "url": "https://github.com/Xocio/Campfire/releases/download/v1.1.35/Campfire.exe"
     }
   }
 }

@@ -1,0 +1,26 @@
+{
+  "releases_link": "https://github.com/herdrdev/herdr/releases/tag/v0.9.5",
+  "repo": "herdrdev/herdr",
+  "tag": "v0.9.5",
+  "stars": 54353,
+  "fork": false,
+  "published_at": "2026-10-14T16:07:28Z",
+  "synced_at": "2026-12-06T03:36:17.215Z",
+  "binaries": {
+    "windows": {
+      "file": "herdr-windows-x86_64.zip",
+      "size": 10037141,
+      "url": "https://github.com/herdrdev/herdr/releases/download/v0.9.5/herdr-windows-x86_64.zip"
+    },
+    "macos": {
+      "file": "herdr-macos-x86_64",
+      "size": 24367600,
+      "url": "https://github.com/herdrdev/herdr/releases/download/v0.9.5/herdr-macos-x86_64"
+    },
+    "linux": {
+      "file": "herdr-linux-x86_64",
+      "size": 30285672,
+      "url": "https://github.com/herdrdev/herdr/releases/download/v0.9.5/herdr-linux-x86_64"
+    }
+  }
+}

@@ -2,28 +2,25 @@
   "releases_link": "https://github.com/BurntSushi/ripgrep/releases/tag/16.0.0",
   "repo": "BurntSushi/ripgrep",
   "tag": "16.0.0",
-  "stars": 70784,
+  "stars": 70817,
   "fork": false,
   "published_at": "2026-11-22T22:59:48Z",
-  "synced_at": "2026-12-05T19:56:28.041Z",
+  "synced_at": "2026-12-06T03:36:32.166Z",
   "binaries": {
     "windows": {
       "file": "ripgrep-16.0.0-x86_64-pc-windows-msvc.zip",
       "size": 1782487,
-      "url": "https://github.com/BurntSushi/ripgrep/releases/download/16.0.0/ripgrep-16.0.0-x86_64-pc-windows-msvc.zip",
-      "arch": "x64"
+      "url": "https://github.com/BurntSushi/ripgrep/releases/download/16.0.0/ripgrep-16.0.0-x86_64-pc-windows-msvc.zip"
     },
     "macos": {
       "file": "ripgrep-16.0.0-x86_64-apple-darwin.tar.gz",
       "size": 1855282,
-      "url": "https://github.com/BurntSushi/ripgrep/releases/download/16.0.0/ripgrep-16.0.0-x86_64-apple-darwin.tar.gz",
-      "arch": "x64"
+      "url": "https://github.com/BurntSushi/ripgrep/releases/download/16.0.0/ripgrep-16.0.0-x86_64-apple-darwin.tar.gz"
     },
     "linux": {
       "file": "ripgrep-16.0.0-x86_64-unknown-linux-gnu.tar.gz",
       "size": 1970751,
-      "url": "https://github.com/BurntSushi/ripgrep/releases/download/16.0.0/ripgrep-16.0.0-x86_64-unknown-linux-gnu.tar.gz",
-      "arch": "x64"
+      "url": "https://github.com/BurntSushi/ripgrep/releases/download/16.0.0/ripgrep-16.0.0-x86_64-unknown-linux-gnu.tar.gz"
     }
   }
 }
