@@ -523,6 +523,7 @@ The n8n software includes open source packages, libraries, and modules, each of 
 * @jridgewell/trace-mapping 0.3.31
 * @js-sdsl/ordered-map 4.4.2
 * @kafkajs/confluent-schema-registry 3.8.0
+* @kurkle/color 0.3.2
 * @kwsites/file-exists 1.1.1
 * @kwsites/promise-deferred 1.1.1
 * @langchain/anthropic 1.5.6
@@ -809,6 +810,7 @@ The n8n software includes open source packages, libraries, and modules, each of 
 * change-case 5.4.4
 * character-entities 2.0.2
 * chardet 2.0.0
+* chart.js 4.4.0
 * chat 4.39.0
 * cheerio 1.1.0
 * chokidar 4.0.3
@@ -1150,7 +1152,7 @@ The n8n software includes open source packages, libraries, and modules, each of 
 * mkdirp-classic 0.5.3
 * module-details-from-path 1.0.4
 * moment 2.30.1
-* moment-timezone 0.5.48
+* moment-timezone 0.6.5
 * mqtt 5.16.0
 * mqtt-packet 9.0.0
 * ms 2.1.3
@@ -1452,6 +1454,7 @@ The n8n software includes open source packages, libraries, and modules, each of 
 * vsimd 0.8.0
 * vue 3.5.26
 * vue-boring-avatars 1.3.0
+* vue-chartjs 5.2.0
 * vue-demi 0.14.10
 * vue-i18n 11.4.14
 * vue-router 4.5.0
@@ -1472,7 +1475,7 @@ The n8n software includes open source packages, libraries, and modules, each of 
 * worker-timers-worker 9.0.15
 * wrap-ansi 7.0.0
 * wrap-ansi 8.1.0
-* ws 8.21.1
+* ws 8.23.0
 * wsl-utils 0.1.0
 * xml 1.0.1
 * xml-crypto 6.4.0

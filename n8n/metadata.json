@@ -1,16 +1,16 @@
 {
-  "releases_link": "https://github.com/n8n-io/n8n/releases/tag/n8n%403.4.5",
+  "releases_link": "https://github.com/n8n-io/n8n/releases/tag/n8n%403.5.4",
   "repo": "n8n-io/n8n",
-  "tag": "n8n@3.4.5",
+  "tag": "n8n@3.5.4",
   "stars": 213215,
   "fork": false,
-  "published_at": "2026-12-07T08:19:29Z",
-  "synced_at": "2026-12-08T01:24:04.307Z",
+  "published_at": "2026-12-07T08:19:14Z",
+  "synced_at": "2026-12-08T23:11:55.861Z",
   "binaries": {
     "unknown": {
       "file": "THIRD_PARTY_LICENSES.md",
-      "size": 142029,
-      "url": "https://github.com/n8n-io/n8n/releases/download/n8n%403.4.5/THIRD_PARTY_LICENSES.md",
+      "size": 142087,
+      "url": "https://github.com/n8n-io/n8n/releases/download/n8n%403.5.4/THIRD_PARTY_LICENSES.md",
       "arch": "x64"
     }
   }
