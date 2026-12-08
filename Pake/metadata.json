@@ -1,28 +1,28 @@
 {
-  "releases_link": "https://github.com/tw93/Pake/releases/tag/V3.21.0",
+  "releases_link": "https://github.com/tw93/Pake/releases/tag/V3.22.0",
   "repo": "tw93/Pake",
-  "tag": "V3.21.0",
+  "tag": "V3.22.0",
   "stars": 64270,
   "fork": false,
-  "published_at": "2026-11-23T14:33:19Z",
-  "synced_at": "2026-12-06T19:55:23.396Z",
+  "published_at": "2026-12-07T02:43:12Z",
+  "synced_at": "2026-12-08T01:23:58.362Z",
   "binaries": {
     "windows": {
       "file": "Grok_x64.msi",
-      "size": 3919872,
-      "url": "https://github.com/tw93/Pake/releases/download/V3.21.0/Grok_x64.msi",
+      "size": 4042752,
+      "url": "https://github.com/tw93/Pake/releases/download/V3.22.0/Grok_x64.msi",
       "arch": "x64"
     },
     "macos": {
       "file": "Grok.dmg",
-      "size": 14262562,
-      "url": "https://github.com/tw93/Pake/releases/download/V3.21.0/Grok.dmg",
+      "size": 13816801,
+      "url": "https://github.com/tw93/Pake/releases/download/V3.22.0/Grok.dmg",
       "arch": "x64"
     },
     "linux": {
       "file": "Grok_x86_64.AppImage",
-      "size": 83806712,
-      "url": "https://github.com/tw93/Pake/releases/download/V3.21.0/Grok_x86_64.AppImage",
+      "size": 83909112,
+      "url": "https://github.com/tw93/Pake/releases/download/V3.22.0/Grok_x86_64.AppImage",
       "arch": "x64"
     }
   }

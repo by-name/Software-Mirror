@@ -1,22 +1,16 @@
 {
-  "releases_link": "https://github.com/google-gemini/gemini-cli/releases/tag/v0.72.0",
+  "releases_link": "https://github.com/google-gemini/gemini-cli/releases/tag/v0.72.1",
   "repo": "google-gemini/gemini-cli",
-  "tag": "v0.72.0",
+  "tag": "v0.72.1",
   "stars": 109674,
   "fork": false,
-  "published_at": "2026-12-02T05:40:47Z",
-  "synced_at": "2026-12-06T19:55:27.288Z",
+  "published_at": "2026-12-07T09:17:40Z",
+  "synced_at": "2026-12-08T01:24:02.774Z",
   "binaries": {
-    "macos": {
-      "file": "gemini-darwin-x64-unsigned.zip",
-      "size": 38045898,
-      "url": "https://github.com/google-gemini/gemini-cli/releases/download/v0.72.0/gemini-darwin-x64-unsigned.zip",
-      "arch": "x64"
-    },
     "unknown": {
       "file": "gemini-cli-bundle.zip",
-      "size": 21273638,
-      "url": "https://github.com/google-gemini/gemini-cli/releases/download/v0.72.0/gemini-cli-bundle.zip",
+      "size": 25499056,
+      "url": "https://github.com/google-gemini/gemini-cli/releases/download/v0.72.1/gemini-cli-bundle.zip",
       "arch": "x64"
     }
   }
