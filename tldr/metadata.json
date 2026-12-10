@@ -5,11 +5,11 @@
   "stars": 64368,
   "fork": false,
   "published_at": "2025-03-07T10:33:27Z",
-  "synced_at": "2026-12-08T23:11:58.493Z",
+  "synced_at": "2026-12-10T02:31:29.615Z",
   "binaries": {
     "unknown": {
       "file": "tldr.zip",
-      "size": 22029986,
+      "size": 22089638,
       "url": "https://github.com/tldr-pages/tldr/releases/download/v2.3/tldr.zip",
       "arch": "x64"
     }

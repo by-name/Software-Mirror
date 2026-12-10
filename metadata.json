@@ -1,5 +1,5 @@
 {
-  "synced_at": "2026-12-08T23:13:01.918Z",
+  "synced_at": "2026-12-10T02:32:30.688Z",
   "count": 21,
   "projects": [
     {
@@ -105,8 +105,8 @@
     },
     {
       "name": "n8n",
-      "releases_link": "https://github.com/n8n-io/n8n/releases/tag/n8n%403.5.4",
-      "tag": "n8n@3.5.4",
+      "releases_link": "https://github.com/n8n-io/n8n/releases/tag/n8n%403.5.5",
+      "tag": "n8n@3.5.5",
       "platforms": [
         "unknown"
       ]
@@ -177,8 +177,8 @@
     },
     {
       "name": "Win11Debloat",
-      "releases_link": "https://github.com/Raphire/Win11Debloat/releases/tag/2026.10.30",
-      "tag": "2026.10.30",
+      "releases_link": "https://github.com/Raphire/Win11Debloat/releases/tag/2026.12.09",
+      "tag": "2026.12.09",
       "platforms": [
         "windows"
       ]

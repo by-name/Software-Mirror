@@ -1,16 +1,16 @@
 {
-  "releases_link": "https://github.com/Raphire/Win11Debloat/releases/tag/2026.10.30",
+  "releases_link": "https://github.com/Raphire/Win11Debloat/releases/tag/2026.12.09",
   "repo": "Raphire/Win11Debloat",
-  "tag": "2026.10.30",
+  "tag": "2026.12.09",
   "stars": 64568,
   "fork": false,
-  "published_at": "2026-10-31T00:58:26Z",
-  "synced_at": "2026-12-08T23:11:49.714Z",
+  "published_at": "2026-12-09T20:09:09Z",
+  "synced_at": "2026-12-10T02:31:23.229Z",
   "binaries": {
     "windows": {
       "file": "Win11Debloat.zip",
-      "size": 759285,
-      "url": "https://github.com/Raphire/Win11Debloat/releases/download/2026.10.30/Win11Debloat.zip",
+      "size": 791633,
+      "url": "https://github.com/Raphire/Win11Debloat/releases/download/2026.12.09/Win11Debloat.zip",
       "arch": "x64"
     }
   }
