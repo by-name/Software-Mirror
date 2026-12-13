@@ -1,16 +1,16 @@
 {
-  "releases_link": "https://github.com/Panniantong/Agent-Reach/releases/tag/v1.6.1",
+  "releases_link": "https://github.com/Panniantong/Agent-Reach/releases/tag/v1.6.2",
   "repo": "Panniantong/Agent-Reach",
-  "tag": "v1.6.1",
+  "tag": "v1.6.2",
   "stars": 117439,
   "fork": false,
-  "published_at": "2026-11-01T07:24:15Z",
-  "synced_at": "2026-12-12T05:14:37.164Z",
+  "published_at": "2026-12-12T07:18:31Z",
+  "synced_at": "2026-12-13T03:58:40.086Z",
   "binaries": {
     "unknown": {
       "file": "agent-reach.zip",
-      "size": 687490,
-      "url": "https://github.com/Panniantong/Agent-Reach/releases/download/v1.6.1/agent-reach.zip",
+      "size": 642448,
+      "url": "https://github.com/Panniantong/Agent-Reach/releases/download/v1.6.2/agent-reach.zip",
       "arch": "x64"
     }
   }

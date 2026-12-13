@@ -1,5 +1,5 @@
 {
-  "synced_at": "2026-12-12T05:15:48.178Z",
+  "synced_at": "2026-12-13T03:59:56.565Z",
   "count": 21,
   "projects": [
     {
@@ -14,8 +14,8 @@
     },
     {
       "name": "Agent-Reach",
-      "releases_link": "https://github.com/Panniantong/Agent-Reach/releases/tag/v1.6.1",
-      "tag": "v1.6.1",
+      "releases_link": "https://github.com/Panniantong/Agent-Reach/releases/tag/v1.6.2",
+      "tag": "v1.6.2",
       "platforms": [
         "unknown"
       ]
@@ -87,8 +87,8 @@
     },
     {
       "name": "lazygit",
-      "releases_link": "https://github.com/jesseduffield/lazygit/releases/tag/v0.67.0",
-      "tag": "v0.67.0",
+      "releases_link": "https://github.com/jesseduffield/lazygit/releases/tag/v0.68.0",
+      "tag": "v0.68.0",
       "platforms": [
         "linux",
         "macos",
@@ -185,8 +185,8 @@
     },
     {
       "name": "yt-dlp",
-      "releases_link": "https://github.com/yt-dlp/yt-dlp/releases/tag/2026.12.06",
-      "tag": "2026.12.06",
+      "releases_link": "https://github.com/yt-dlp/yt-dlp/releases/tag/2026.12.12",
+      "tag": "2026.12.12",
       "platforms": [
         "linux",
         "macos",
