@@ -1,28 +1,28 @@
 {
-  "releases_link": "https://github.com/junegunn/fzf/releases/tag/v0.75.0",
+  "releases_link": "https://github.com/junegunn/fzf/releases/tag/v0.76.0",
   "repo": "junegunn/fzf",
-  "tag": "v0.75.0",
+  "tag": "v0.76.0",
   "stars": 84869,
   "fork": false,
-  "published_at": "2026-11-07T12:03:59Z",
-  "synced_at": "2026-12-14T03:23:24.404Z",
+  "published_at": "2026-12-14T13:05:08Z",
+  "synced_at": "2026-12-15T09:35:35.322Z",
   "binaries": {
     "windows": {
-      "file": "fzf-0.75.0-windows_amd64.msi",
-      "size": 2121728,
-      "url": "https://github.com/junegunn/fzf/releases/download/v0.75.0/fzf-0.75.0-windows_amd64.msi",
+      "file": "fzf-0.76.0-windows_amd64.msi",
+      "size": 2183168,
+      "url": "https://github.com/junegunn/fzf/releases/download/v0.76.0/fzf-0.76.0-windows_amd64.msi",
       "arch": "x64"
     },
     "macos": {
-      "file": "fzf-0.75.0-darwin_amd64.tar.gz",
-      "size": 2364718,
-      "url": "https://github.com/junegunn/fzf/releases/download/v0.75.0/fzf-0.75.0-darwin_amd64.tar.gz",
+      "file": "fzf-0.76.0-darwin_amd64.tar.gz",
+      "size": 2441885,
+      "url": "https://github.com/junegunn/fzf/releases/download/v0.76.0/fzf-0.76.0-darwin_amd64.tar.gz",
       "arch": "x64"
     },
     "linux": {
-      "file": "fzf-0.75.0-linux_amd64.tar.gz",
-      "size": 2294235,
-      "url": "https://github.com/junegunn/fzf/releases/download/v0.75.0/fzf-0.75.0-linux_amd64.tar.gz",
+      "file": "fzf-0.76.0-linux_amd64.tar.gz",
+      "size": 2375954,
+      "url": "https://github.com/junegunn/fzf/releases/download/v0.76.0/fzf-0.76.0-linux_amd64.tar.gz",
       "arch": "x64"
     }
   }

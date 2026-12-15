@@ -1,16 +1,16 @@
 {
-  "releases_link": "https://github.com/obsidianmd/obsidian-skills/releases/tag/1.2.3",
+  "releases_link": "https://github.com/obsidianmd/obsidian-skills/releases/tag/1.2.4",
   "repo": "obsidianmd/obsidian-skills",
-  "tag": "1.2.3",
+  "tag": "1.2.4",
   "stars": 56485,
   "fork": false,
-  "published_at": "2026-11-25T18:28:57Z",
-  "synced_at": "2026-12-14T03:23:26.989Z",
+  "published_at": "2026-12-14T17:39:28Z",
+  "synced_at": "2026-12-15T09:35:39.944Z",
   "binaries": {
     "unknown": {
       "file": "obsidian-gemini.tar.gz",
-      "size": 22354,
-      "url": "https://github.com/obsidianmd/obsidian-skills/releases/download/1.2.3/obsidian-gemini.tar.gz",
+      "size": 23786,
+      "url": "https://github.com/obsidianmd/obsidian-skills/releases/download/1.2.4/obsidian-gemini.tar.gz",
       "arch": "x64"
     }
   }

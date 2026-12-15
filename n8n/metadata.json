@@ -1,16 +1,22 @@
 {
-  "releases_link": "https://github.com/n8n-io/n8n/releases/tag/n8n%403.5.6",
+  "releases_link": "https://github.com/n8n-io/n8n/releases/tag/n8n%403.6.4",
   "repo": "n8n-io/n8n",
-  "tag": "n8n@3.5.6",
+  "tag": "n8n@3.6.4",
   "stars": 213215,
   "fork": false,
-  "published_at": "2026-12-10T08:42:07Z",
-  "synced_at": "2026-12-14T03:23:26.517Z",
+  "published_at": "2026-12-14T16:05:19Z",
+  "synced_at": "2026-12-15T09:35:39.115Z",
   "binaries": {
+    "linux": {
+      "file": "n8n-assistant-3.6.4-linux-arm64.tar.gz",
+      "size": 34883742,
+      "url": "https://github.com/n8n-io/n8n/releases/download/n8n%403.6.4/n8n-assistant-3.6.4-linux-arm64.tar.gz",
+      "arch": "arm64"
+    },
     "unknown": {
-      "file": "THIRD_PARTY_LICENSES.md",
-      "size": 142087,
-      "url": "https://github.com/n8n-io/n8n/releases/download/n8n%403.5.6/THIRD_PARTY_LICENSES.md",
+      "file": "n8n-assistant-3.6.4.tar.gz",
+      "size": 36190245,
+      "url": "https://github.com/n8n-io/n8n/releases/download/n8n%403.6.4/n8n-assistant-3.6.4.tar.gz",
       "arch": "x64"
     }
   }

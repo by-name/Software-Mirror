@@ -1,5 +1,5 @@
 {
-  "synced_at": "2026-12-14T03:24:29.819Z",
+  "synced_at": "2026-12-15T09:36:45.213Z",
   "count": 21,
   "projects": [
     {
@@ -58,8 +58,8 @@
     },
     {
       "name": "fzf",
-      "releases_link": "https://github.com/junegunn/fzf/releases/tag/v0.75.0",
-      "tag": "v0.75.0",
+      "releases_link": "https://github.com/junegunn/fzf/releases/tag/v0.76.0",
+      "tag": "v0.76.0",
       "platforms": [
         "linux",
         "macos",
@@ -105,16 +105,17 @@
     },
     {
       "name": "n8n",
-      "releases_link": "https://github.com/n8n-io/n8n/releases/tag/n8n%403.5.6",
-      "tag": "n8n@3.5.6",
+      "releases_link": "https://github.com/n8n-io/n8n/releases/tag/n8n%403.6.4",
+      "tag": "n8n@3.6.4",
       "platforms": [
+        "linux",
         "unknown"
       ]
     },
     {
       "name": "obsidian-skills",
-      "releases_link": "https://github.com/obsidianmd/obsidian-skills/releases/tag/1.2.3",
-      "tag": "1.2.3",
+      "releases_link": "https://github.com/obsidianmd/obsidian-skills/releases/tag/1.2.4",
+      "tag": "1.2.4",
       "platforms": [
         "unknown"
       ]
