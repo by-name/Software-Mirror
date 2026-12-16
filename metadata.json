@@ -1,5 +1,5 @@
 {
-  "synced_at": "2026-12-15T09:36:45.213Z",
+  "synced_at": "2026-12-16T05:38:47.594Z",
   "count": 21,
   "projects": [
     {
@@ -68,8 +68,8 @@
     },
     {
       "name": "gemini-cli",
-      "releases_link": "https://github.com/google-gemini/gemini-cli/releases/tag/v0.73.0",
-      "tag": "v0.73.0",
+      "releases_link": "https://github.com/google-gemini/gemini-cli/releases/tag/v0.74.0",
+      "tag": "v0.74.0",
       "platforms": [
         "macos",
         "unknown"
