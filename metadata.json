@@ -1,5 +1,5 @@
 {
-  "synced_at": "2026-12-16T05:38:47.594Z",
+  "synced_at": "2026-12-16T20:51:18.464Z",
   "count": 21,
   "projects": [
     {
@@ -105,8 +105,8 @@
     },
     {
       "name": "n8n",
-      "releases_link": "https://github.com/n8n-io/n8n/releases/tag/n8n%403.6.4",
-      "tag": "n8n@3.6.4",
+      "releases_link": "https://github.com/n8n-io/n8n/releases/tag/n8n%403.6.5",
+      "tag": "n8n@3.6.5",
       "platforms": [
         "linux",
         "unknown"
@@ -152,8 +152,8 @@
     },
     {
       "name": "rtk",
-      "releases_link": "https://github.com/rtk-ai/rtk/releases/tag/v1.3.0",
-      "tag": "v1.3.0",
+      "releases_link": "https://github.com/rtk-ai/rtk/releases/tag/v1.4.0",
+      "tag": "v1.4.0",
       "platforms": [
         "linux",
         "macos",
