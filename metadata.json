@@ -1,5 +1,5 @@
 {
-  "synced_at": "2026-12-17T17:43:35.274Z",
+  "synced_at": "2026-12-18T17:28:47.398Z",
   "count": 21,
   "projects": [
     {
@@ -68,10 +68,9 @@
     },
     {
       "name": "gemini-cli",
-      "releases_link": "https://github.com/google-gemini/gemini-cli/releases/tag/v0.74.0",
-      "tag": "v0.74.0",
+      "releases_link": "https://github.com/google-gemini/gemini-cli/releases/tag/v0.74.1",
+      "tag": "v0.74.1",
       "platforms": [
-        "macos",
         "unknown"
       ]
     },
@@ -105,8 +104,8 @@
     },
     {
       "name": "n8n",
-      "releases_link": "https://github.com/n8n-io/n8n/releases/tag/n8n%403.6.6",
-      "tag": "n8n@3.6.6",
+      "releases_link": "https://github.com/n8n-io/n8n/releases/tag/n8n%403.6.8",
+      "tag": "n8n@3.6.8",
       "platforms": [
         "linux",
         "unknown"
