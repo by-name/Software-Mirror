@@ -1,5 +1,5 @@
 {
-  "synced_at": "2026-12-19T16:37:54.325Z",
+  "synced_at": "2026-12-20T16:56:53.420Z",
   "count": 21,
   "projects": [
     {
@@ -131,8 +131,8 @@
     },
     {
       "name": "Pake",
-      "releases_link": "https://github.com/tw93/Pake/releases/tag/V3.22.0",
-      "tag": "V3.22.0",
+      "releases_link": "https://github.com/tw93/Pake/releases/tag/V3.23.0",
+      "tag": "V3.23.0",
       "platforms": [
         "linux",
         "macos",
