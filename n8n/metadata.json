@@ -1,22 +1,22 @@
 {
-  "releases_link": "https://github.com/n8n-io/n8n/releases/tag/n8n%403.6.8",
+  "releases_link": "https://github.com/n8n-io/n8n/releases/tag/n8n%403.7.4",
   "repo": "n8n-io/n8n",
-  "tag": "n8n@3.6.8",
+  "tag": "n8n@3.7.4",
   "stars": 213215,
   "fork": false,
-  "published_at": "2026-12-18T10:09:17Z",
-  "synced_at": "2026-12-21T20:51:33.241Z",
+  "published_at": "2026-12-18T10:12:32Z",
+  "synced_at": "2026-12-22T18:49:54.816Z",
   "binaries": {
     "linux": {
-      "file": "n8n-assistant-3.6.8-linux-arm64.tar.gz",
-      "size": 35055817,
-      "url": "https://github.com/n8n-io/n8n/releases/download/n8n%403.6.8/n8n-assistant-3.6.8-linux-arm64.tar.gz",
+      "file": "n8n-assistant-3.7.4-linux-arm64.tar.gz",
+      "size": 38896127,
+      "url": "https://github.com/n8n-io/n8n/releases/download/n8n%403.7.4/n8n-assistant-3.7.4-linux-arm64.tar.gz",
       "arch": "arm64"
     },
     "unknown": {
-      "file": "n8n-assistant-3.6.8.tar.gz",
-      "size": 36364360,
-      "url": "https://github.com/n8n-io/n8n/releases/download/n8n%403.6.8/n8n-assistant-3.6.8.tar.gz",
+      "file": "n8n-assistant-3.7.4.tar.gz",
+      "size": 40204549,
+      "url": "https://github.com/n8n-io/n8n/releases/download/n8n%403.7.4/n8n-assistant-3.7.4.tar.gz",
       "arch": "x64"
     }
   }

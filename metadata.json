@@ -1,5 +1,5 @@
 {
-  "synced_at": "2026-12-21T20:52:38.262Z",
+  "synced_at": "2026-12-22T18:51:01.447Z",
   "count": 21,
   "projects": [
     {
@@ -14,8 +14,8 @@
     },
     {
       "name": "Agent-Reach",
-      "releases_link": "https://github.com/Panniantong/Agent-Reach/releases/tag/v1.6.2",
-      "tag": "v1.6.2",
+      "releases_link": "https://github.com/Panniantong/Agent-Reach/releases/tag/v1.6.3",
+      "tag": "v1.6.3",
       "platforms": [
         "unknown"
       ]
@@ -104,8 +104,8 @@
     },
     {
       "name": "n8n",
-      "releases_link": "https://github.com/n8n-io/n8n/releases/tag/n8n%403.6.8",
-      "tag": "n8n@3.6.8",
+      "releases_link": "https://github.com/n8n-io/n8n/releases/tag/n8n%403.7.4",
+      "tag": "n8n@3.7.4",
       "platforms": [
         "linux",
         "unknown"
