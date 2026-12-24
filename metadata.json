@@ -1,5 +1,5 @@
 {
-  "synced_at": "2026-12-23T18:44:55.607Z",
+  "synced_at": "2026-12-24T18:23:36.072Z",
   "count": 21,
   "projects": [
     {
@@ -40,7 +40,7 @@
     },
     {
       "name": "Campfire",
-      "releases_link": "https://github.com/Xocio/Campfire/releases/tag/v1.1.35",
+      "releases_link": "https://github.com/Nagikun0/Campfire/releases/tag/v1.1.35",
       "tag": "v1.1.35",
       "platforms": [
         "windows"
@@ -104,8 +104,8 @@
     },
     {
       "name": "n8n",
-      "releases_link": "https://github.com/n8n-io/n8n/releases/tag/n8n%403.7.5",
-      "tag": "n8n@3.7.5",
+      "releases_link": "https://github.com/n8n-io/n8n/releases/tag/n8n%403.7.6",
+      "tag": "n8n@3.7.6",
       "platforms": [
         "linux",
         "unknown"
