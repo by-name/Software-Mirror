@@ -1,5 +1,5 @@
 {
-  "synced_at": "2026-12-24T18:23:36.072Z",
+  "synced_at": "2026-12-25T18:24:54.379Z",
   "count": 21,
   "projects": [
     {
@@ -40,8 +40,8 @@
     },
     {
       "name": "Campfire",
-      "releases_link": "https://github.com/Nagikun0/Campfire/releases/tag/v1.1.35",
-      "tag": "v1.1.35",
+      "releases_link": "https://github.com/Nagikun0/Campfire/releases/tag/v1.1.36",
+      "tag": "v1.1.36",
       "platforms": [
         "windows"
       ]
@@ -86,8 +86,8 @@
     },
     {
       "name": "lazygit",
-      "releases_link": "https://github.com/jesseduffield/lazygit/releases/tag/v0.68.0",
-      "tag": "v0.68.0",
+      "releases_link": "https://github.com/jesseduffield/lazygit/releases/tag/v0.69.0",
+      "tag": "v0.69.0",
       "platforms": [
         "linux",
         "macos",
