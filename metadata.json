@@ -1,5 +1,5 @@
 {
-  "synced_at": "2026-12-25T18:24:54.379Z",
+  "synced_at": "2026-12-26T17:25:41.689Z",
   "count": 21,
   "projects": [
     {
@@ -40,8 +40,8 @@
     },
     {
       "name": "Campfire",
-      "releases_link": "https://github.com/Nagikun0/Campfire/releases/tag/v1.1.36",
-      "tag": "v1.1.36",
+      "releases_link": "https://github.com/Nagikun0/Campfire/releases/tag/v1.1.37",
+      "tag": "v1.1.37",
       "platforms": [
         "windows"
       ]
@@ -58,8 +58,8 @@
     },
     {
       "name": "fzf",
-      "releases_link": "https://github.com/junegunn/fzf/releases/tag/v0.76.0",
-      "tag": "v0.76.0",
+      "releases_link": "https://github.com/junegunn/fzf/releases/tag/v0.77.0",
+      "tag": "v0.77.0",
       "platforms": [
         "linux",
         "macos",

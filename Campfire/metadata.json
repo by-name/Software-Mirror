@@ -1,16 +1,16 @@
 {
-  "releases_link": "https://github.com/Nagikun0/Campfire/releases/tag/v1.1.36",
+  "releases_link": "https://github.com/Nagikun0/Campfire/releases/tag/v1.1.37",
   "repo": "Xocio/Campfire",
-  "tag": "v1.1.36",
+  "tag": "v1.1.37",
   "stars": 462,
   "fork": false,
-  "published_at": "2026-12-25T05:30:49Z",
-  "synced_at": "2026-12-25T18:23:42.331Z",
+  "published_at": "2026-12-26T10:11:24Z",
+  "synced_at": "2026-12-26T17:24:32.193Z",
   "binaries": {
     "windows": {
       "file": "Campfire.exe",
-      "size": 20872360,
-      "url": "https://github.com/Nagikun0/Campfire/releases/download/v1.1.36/Campfire.exe",
+      "size": 20906152,
+      "url": "https://github.com/Nagikun0/Campfire/releases/download/v1.1.37/Campfire.exe",
       "arch": "x64"
     }
   }
