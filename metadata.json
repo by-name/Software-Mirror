@@ -1,5 +1,5 @@
 {
-  "synced_at": "2026-12-26T17:25:41.689Z",
+  "synced_at": "2026-12-27T17:51:02.199Z",
   "count": 21,
   "projects": [
     {
@@ -22,8 +22,8 @@
     },
     {
       "name": "archify",
-      "releases_link": "https://github.com/tt-a1i/archify/releases/tag/v3.4.0",
-      "tag": "v3.4.0",
+      "releases_link": "https://github.com/tt-a1i/archify/releases/tag/v3.5.0",
+      "tag": "v3.5.0",
       "platforms": [
         "unknown"
       ]

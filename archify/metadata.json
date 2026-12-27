@@ -1,16 +1,16 @@
 {
-  "releases_link": "https://github.com/tt-a1i/archify/releases/tag/v3.4.0",
+  "releases_link": "https://github.com/tt-a1i/archify/releases/tag/v3.5.0",
   "repo": "tt-a1i/archify",
-  "tag": "v3.4.0",
+  "tag": "v3.5.0",
   "stars": 103815,
   "fork": false,
-  "published_at": "2026-12-18T19:03:10Z",
-  "synced_at": "2026-12-26T17:24:35.168Z",
+  "published_at": "2026-12-27T16:30:05Z",
+  "synced_at": "2026-12-27T17:49:54.777Z",
   "binaries": {
     "unknown": {
       "file": "archify.zip",
-      "size": 6710629,
-      "url": "https://github.com/tt-a1i/archify/releases/download/v3.4.0/archify.zip",
+      "size": 6665606,
+      "url": "https://github.com/tt-a1i/archify/releases/download/v3.5.0/archify.zip",
       "arch": "x64"
     }
   }
