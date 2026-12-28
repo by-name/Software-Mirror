@@ -1,5 +1,5 @@
 {
-  "synced_at": "2026-12-27T17:51:02.199Z",
+  "synced_at": "2026-12-28T22:02:19.220Z",
   "count": 21,
   "projects": [
     {
@@ -40,8 +40,8 @@
     },
     {
       "name": "Campfire",
-      "releases_link": "https://github.com/Nagikun0/Campfire/releases/tag/v1.1.37",
-      "tag": "v1.1.37",
+      "releases_link": "https://github.com/Nagikun0/Campfire/releases/tag/v1.1.38",
+      "tag": "v1.1.38",
       "platforms": [
         "windows"
       ]
@@ -177,8 +177,8 @@
     },
     {
       "name": "Win11Debloat",
-      "releases_link": "https://github.com/Raphire/Win11Debloat/releases/tag/2026.12.09",
-      "tag": "2026.12.09",
+      "releases_link": "https://github.com/Raphire/Win11Debloat/releases/tag/2026.12.28",
+      "tag": "2026.12.28",
       "platforms": [
         "windows"
       ]
