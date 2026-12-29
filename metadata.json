@@ -1,5 +1,5 @@
 {
-  "synced_at": "2026-12-28T22:02:19.220Z",
+  "synced_at": "2026-12-29T19:41:21.247Z",
   "count": 21,
   "projects": [
     {
@@ -177,8 +177,8 @@
     },
     {
       "name": "Win11Debloat",
-      "releases_link": "https://github.com/Raphire/Win11Debloat/releases/tag/2026.12.28",
-      "tag": "2026.12.28",
+      "releases_link": "https://github.com/Raphire/Win11Debloat/releases/tag/2026.12.28-r2",
+      "tag": "2026.12.28-r2",
       "platforms": [
         "windows"
       ]
