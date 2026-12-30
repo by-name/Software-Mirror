@@ -1,11 +1,11 @@
 {
-  "synced_at": "2026-12-29T19:41:21.247Z",
+  "synced_at": "2026-12-30T23:34:04.797Z",
   "count": 21,
   "projects": [
     {
       "name": "7-zip",
-      "releases_link": "https://github.com/ip7z/7zip/releases/tag/26.06",
-      "tag": "26.06",
+      "releases_link": "https://github.com/ip7z/7zip/releases/tag/26.07",
+      "tag": "26.07",
       "platforms": [
         "linux",
         "macos",
@@ -104,8 +104,8 @@
     },
     {
       "name": "n8n",
-      "releases_link": "https://github.com/n8n-io/n8n/releases/tag/n8n%403.7.6",
-      "tag": "n8n@3.7.6",
+      "releases_link": "https://github.com/n8n-io/n8n/releases/tag/n8n%403.7.8",
+      "tag": "n8n@3.7.8",
       "platforms": [
         "linux",
         "unknown"
