@@ -1,5 +1,5 @@
 {
-  "synced_at": "2026-12-30T23:34:04.797Z",
+  "synced_at": "2026-12-31T19:35:40.670Z",
   "count": 21,
   "projects": [
     {
@@ -104,8 +104,8 @@
     },
     {
       "name": "n8n",
-      "releases_link": "https://github.com/n8n-io/n8n/releases/tag/n8n%403.7.8",
-      "tag": "n8n@3.7.8",
+      "releases_link": "https://github.com/n8n-io/n8n/releases/tag/n8n%403.7.9",
+      "tag": "n8n@3.7.9",
       "platforms": [
         "linux",
         "unknown"
